@@ -1,0 +1,49 @@
+# RealTimeDataProvider返回字段说明
+
+|字段名称|字段含义|
+| --- | --- |
+| marketType | 市场类型,沪市:1,深市:2 |
+| code | 证券代码 |
+| name | 证券名称 |
+| buy1 | 买一 |
+| buy2 | 买二 |
+| buy3 | 买三 |
+| buy4 | 买四 |
+| buy5 | 买五 |
+| sell1 | 卖一 |
+| sell2 | 卖二 |
+| sell3 | 卖三 |
+| sell4 | 卖四 |
+| sell5 | 卖五 |
+| buy1Volume | 买一手数 |
+| buy2Volume | 买二手数 |
+| buy3Volume | 买三手数 |
+| buy4Volume | 买四手数 |
+| buy5Volume | 买五手数 |
+| sell1Volume | 卖一手数 |
+| sell2Volume | 卖二手数 |
+| sell3Volume | 卖三手数 |
+| sell4Volume | 卖四手数 |
+| sell5Volume | 卖五手数 |
+| limitUp | 涨停价 |
+| limitDown | 跌停价 |
+| close | 最新价,收盘价 |
+| avgCost | 均价 |
+| changeAmount | 涨跌额 |
+| open | 开盘价 |
+| change | 涨跌幅 |
+| high | 最高价 |
+| volume | 成交量,单位：手 |
+| low | 最低价 |
+| lastClose | 昨日收盘价 |
+| amount | 成交额,单位:万 |
+| quantityRelative | 量比 |
+| turnoverRate | 换手率 |
+| PE | 市盈率 |
+| outerDisc | 外盘,主动买,单位:手 |
+| innerDisc | 内盘,主动卖,单位:手 |
+| committeeThan | 委比,百分比 |
+| committeeSent | 委差 |
+| PB | 市净率 |
+| marketValue |流通市值,单位:亿 |
+| totalValue | 总市值,单位:亿 |
