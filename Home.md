@@ -2,6 +2,11 @@ Welcome to the JQuant wiki!
 
 # changelog
 
+### 0.2
+
+* 股票数据接口统一返回`StockDataParseException`，client更容易判断解析数据是否正常。
+* 股票数据统一从同花顺获取，个别类别数据同花顺不提供，或者提供的数据不够全面的从其他数据源获取。
+
 ### 0.1(2016.08.11)
 
 Features:
